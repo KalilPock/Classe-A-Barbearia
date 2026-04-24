@@ -1,0 +1,4 @@
+node_modules/
+*.sqlite
+api/node_modules/
+mobile/node_modules/
